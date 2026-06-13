@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Emprestimo
+comment0.text=\r\nClasse\ Emprestimo\r\n\ \ \ \ Composi\u00E7\u00E3o\ com\ Livro\ e\ Usuario\r\n\ \ \ \ Atributos\:\ DataEmpestimo,\ DataDevolucao\r\n\ \ \ \ M\u00E9todo\:\ ExibirResumoEmprestimo()\r\n\r\n
+comment1.params=livro\ usuario\ dataEmprestimo\ dataDevolucao
+comment1.target=Emprestimo(Livro,\ Usuario,\ double,\ double)
+comment2.params=
+comment2.target=void\ ExibirResumoEmprestimo()
+comment3.params=
+comment3.target=void\ ExibirResumoDevolucao()
+numComments=4
